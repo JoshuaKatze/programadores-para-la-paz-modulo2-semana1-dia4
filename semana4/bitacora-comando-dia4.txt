@@ -1,8 +1,8 @@
 Bitácora de comando – Módulo 2 Semana 1 Día 4
 
-Nombre del estudiante:
+Nombre del estudiante: Maria del Mar Granda
 Fecha:
-Nombre de la rama:
+Nombre de la rama:maria_granda
 
 Comando nuevo del día:
 npm run api
@@ -11,11 +11,11 @@ Escribe los comandos que usaste durante la práctica.
 
 1. Comando usado para clonar el repositorio:
 
-Respuesta:
+Respuesta: git clone URL_Proyecto
 
 2. Comando usado para entrar a la carpeta del proyecto:
 
-Respuesta:
+Respuesta:cd
 
 3. Comando usado para crear tu rama personal:
 
