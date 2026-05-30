@@ -64,7 +64,7 @@ http://localhost:3000
 8. Cargar propuestas existentes
 
 9. Escribir una nueva propuesta en el formulario
-
+ 
 10. Completar título, mensaje, categoría, audiencia, tono, llamado a la acción y autor
 
 11. Enviar la propuesta
