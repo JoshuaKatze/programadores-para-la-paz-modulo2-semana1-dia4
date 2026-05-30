@@ -46,7 +46,7 @@ Respuesta: Es el que se encarga de escribir y guardar los datos en el archivo de
 
 Respuesta: Porque estamos trabajando con un simple archivo .json, que aunque puede ser practico es limitado cuando subimos a grandes cantidades de clientes
 
-11. ¿Qué significa validar campos antes de guardar una propuesta?
+11. ¿Qué significa validar campos antes de guardar una propuest?
 
 Respuesta: Se refiere a los if, los condicionales, si algo de los campos del formulario esta incompleto el proceso se frena
 

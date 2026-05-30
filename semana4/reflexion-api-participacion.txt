@@ -22,4 +22,8 @@ En tu respuesta menciona al menos tres de estas ideas:
 - reglas editoriales
 - moderación responsable
 
-Respuesta:
+Respuesta: Una plataforma comunitaria que recibe propuestas debe estructurar y procesar su información con total responsabilidad para garantizar una
+ participación ciudadana real y efectiva. Al organizar y validar los datos mediante reglas editoriales claras, se asegura que las iniciativas sean 
+ respetuosas y viables, promoviendo una sana convivencia digital lejos de discursos de odio o ataques. Además, responder con un lenguaje claro y ofrecer 
+ respuestas transparentes ante cada postulación es clave para construir confianza comunitaria, demostrando que cada voz cuenta y es tomada en cuenta 
+con seriedad.

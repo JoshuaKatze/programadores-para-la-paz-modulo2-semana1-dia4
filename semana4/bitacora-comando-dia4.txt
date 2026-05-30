@@ -55,16 +55,17 @@ Respuesta: Lo cambie, lo deje como "gracias, la buena papi" jaja
 
 12. Comando usado para revisar cambios en Git:
 
-Respuesta:
+Respuesta: git status
 
 13. Comando usado para agregar cambios:
 
-Respuesta:
+Respuesta: git add .
 
 14. Comando usado para crear commit:
 
-Respuesta:
+Respuesta: git commit -m "API formulario JSON modulo 2 semana 1 dia 4"
 
 15. Comando usado para publicar la rama:
 
-Respuesta:
+Respuesta: git push -u origin joshua_fernandez
+

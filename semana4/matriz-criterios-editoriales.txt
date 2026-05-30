@@ -8,77 +8,77 @@ Revisa la propuesta que enviaste desde el formulario comunitario.
 
 1. Título del mensaje o propuesta:
 
-Respuesta:
+Respuesta: olaola
 
 2. Narrativa digital:
 ¿Qué historia, necesidad o propósito comunitario comunica la propuesta?
 
-Respuesta:
+Respuesta: Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.dasdawdsawdsawdsa
 
 3. Audiencia principal:
 Ejemplos: jóvenes, familias, líderes comunitarios, comunidad general, docentes, participantes del programa.
 
-Respuesta:
+Respuesta: convivencia-digital
 
 4. Propósito del mensaje:
 Ejemplos: informar, convocar, prevenir desinformación, promover convivencia, recoger propuestas, orientar a la comunidad.
 
-Respuesta:
+Respuesta: Verificar que el servidor funcione de manera correcta
 
 5. Tono del mensaje:
 Ejemplos: informativo, respetuoso, pedagógico, preventivo, convocante, institucional, cercano.
 
-Respuesta:
+Respuesta: institucional
 
 6. Llamado a la acción:
 ¿Qué debe hacer la persona que lee el mensaje?
 
-Respuesta:
+Respuesta: Verificar que haya llegado de manera correcta
 
 7. Lenguaje responsable y no estigmatizante:
 
 Marca con SÍ o NO.
 
 El mensaje evita insultos:
-Respuesta:
+Respuesta: SI
 
 El mensaje evita generalizaciones sobre grupos:
-Respuesta:
+Respuesta: SI
 
 El mensaje evita lenguaje alarmista:
-Respuesta:
+Respuesta: SI
 
 El mensaje evita señalamientos sin evidencia:
-Respuesta:
+Respuesta: SI
 
 El mensaje evita ridiculizar o excluir:
-Respuesta:
+Respuesta: SI
 
 El mensaje promueve convivencia:
-Respuesta:
+Respuesta: SI
 
 8. Reglas editoriales mínimas:
 
 El mensaje tiene título claro:
-Respuesta:
+Respuesta: Lo tiene
 
 El mensaje tiene propósito comunitario:
-Respuesta:
+Respuesta: Tiene como proposito verificar el funcionamiento de la red comunitaria
 
 El mensaje tiene categoría adecuada:
-Respuesta:
+Respuesta: Creo que la tiene
 
 El mensaje usa lenguaje claro:
-Respuesta:
+Respuesta: Talvez, gatos u olaola, no son mensajes claros, repito, era con el fin de verificar el funcionamiento del servidor
 
 El mensaje indica fuente cuando hace afirmaciones verificables:
-Respuesta:
+Respuesta: No lo hace, no hace afirmaciones
 
 El mensaje puede publicarse sin revisión adicional:
-Respuesta:
+Respuesta: Se puede, en verdad no dice mucho
 
 9. Mejora propuesta:
 
 Escribe una versión mejorada del mensaje aplicando lenguaje responsable, tono adecuado y llamado a la acción claro.
 
-Respuesta:
+Respuesta: Si quisiera enviar una propuesta que fuera util y con el mismo proposito seria algo como; se le pide a los equipos de desarrollo de la pagina verificar el estado de la pagina/servidor con constancia para asegurar la buena funcion y permitir la comunicacion de la comunidad de forma efectiva.

@@ -8,41 +8,41 @@ Revisa la propuesta que enviaste desde el formulario y responde.
 
 1. ¿La propuesta tiene un título claro?
 
-Respuesta:
+Respuesta: Su proposito era comprobar el funcionamiento del servidor, por lo que no
 
 2. ¿El mensaje explica un propósito comunitario?
 
-Respuesta:
+Respuesta: Su proposito era comprobar el funcionamiento del servidor, por lo que no
 
 3. ¿La audiencia está definida?
 
-Respuesta:
+Respuesta: Su proposito era comprobar el funcionamiento del servidor, por lo que no
 
 4. ¿El tono es adecuado para una comunidad?
 
-Respuesta:
+Respuesta: Su proposito era comprobar el funcionamiento del servidor, por lo que no
 
 5. ¿El llamado a la acción es comprensible?
 
-Respuesta:
+Respuesta: Su proposito era comprobar el funcionamiento del servidor, por lo que no
 
 6. ¿El mensaje evita lenguaje ofensivo, alarmista o estigmatizante?
 
-Respuesta:
+Respuesta: Si, no hay lenguaje ofensivo
 
 7. ¿La categoría seleccionada ayuda a organizar la información?
 
-Respuesta:
+Respuesta: Su proposito era comprobar el funcionamiento del servidor, por lo que no
 
 8. ¿Qué dato adicional ayudaría a mejorar la transparencia?
 Ejemplos: fuente, fecha de publicación, responsable, canal, evidencia mínima.
 
-Respuesta:
+Respuesta: Una seccion para subir imagenes que comprueben evidencias de lo afirmado, ejemplo; aguas residuales en el sector
 
 9. Escribe una versión mejorada de tu propuesta comunitaria:
 
-Respuesta:
+Respuesta: Si quisiera enviar una propuesta que fuera util y con el mismo proposito seria algo como; se le pide a los equipos de desarrollo de la pagina verificar el estado de la pagina/servidor con constancia para asegurar la buena funcion y permitir la comunicacion de la comunidad de forma efectiva.
 
 10. ¿Qué debería hacer un equipo de moderación antes de publicar una propuesta recibida?
 
-Respuesta:
+Respuesta: Verificar las fuentes, su proposito verdadero, que no incite al odio o vulneracion de otros
